@@ -1,0 +1,9 @@
+.App {
+  text-align: center;
+}
+
+form{
+  width: 1170px;
+  margin: auto;
+  display: flex;
+}
